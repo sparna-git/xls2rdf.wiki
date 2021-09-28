@@ -6,8 +6,7 @@
 2. Make sure you have Java >= 8 installed and available;
 3. Open a terminal/prompt where you downloaded the command-line application, and run :
 
-```
-#!bash
+```bash
 java -jar xls2rdf-app-x.y.z-onejar.jar
 ```
 You should see the help message given below, with all the options documented.
@@ -15,8 +14,7 @@ You should see the help message given below, with all the options documented.
 4. Create an Excel file from the [formatting instructions in the documentation](http://labs.sparna.fr/skos-play/convert#documentation).
 5. Run a command similar to this one to generate a SKOS or RDF file from the Excel file
 
-```
-#!bash
+```bash
 java -jar xls2rdf-app-x.y.z-onejar.jar convert -i path_to_excel_file.xlsx -o output_rdf.ttl -l en 
 ```
 
@@ -24,8 +22,7 @@ java -jar xls2rdf-app-x.y.z-onejar.jar convert -i path_to_excel_file.xlsx -o out
 
 ## Parameters documentation
 
-```
-#!text
+```text
 Usage: <main class> [options] [command] [command options]
   Options:
     -h, --help
